@@ -66,4 +66,4 @@ python main.py
 <hr>
 <h2>🎬 Video Output</h2>
 <p>Watch our full video combining all four images with narration and background music:<br>
-📎 <em>(Add video link here)</em></p>
+📎 <em>((https://youtu.be/LRnxm0dGxL8?si=xPEkrBBpzfSXWNgZ))</em></p>
