@@ -24,9 +24,7 @@ We reimagine her story through AI-generated visuals using prompts, scripting, an
 ├── main.py               # Python script to send prompts to ComfyUI
 ├── prompts.txt           # 4 positive prompts (anime-style descriptions)
 ├── story.txt             # Matching narration (used for video subtitles or guidance)
-├── workflows/            # Original ComfyUI JSON workflows (1–5)
-├── converted/            # Converted prompt-mode JSONs for ComfyUI API
-├── output_images/        # Folder where final images will be saved
+├── workflow              # Original ComfyUI JSON workflows 
 └── README.md             # Overview and setup instructions
 </code></pre>
 <hr>
@@ -66,4 +64,4 @@ python main.py
 <hr>
 <h2>🎬 Video Output</h2>
 <p>Watch our full video combining all four images with narration and background music:<br>
-📎 <em>((https://youtu.be/LRnxm0dGxL8?si=xPEkrBBpzfSXWNgZ))</em></p>
+📎 <em>(https://youtu.be/LRnxm0dGxL8?si=xPEkrBBpzfSXWNgZ)</em></p>
