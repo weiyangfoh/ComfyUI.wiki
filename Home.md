@@ -21,6 +21,8 @@ We reimagine her story through AI-generated visuals using prompts, scripting, an
 <h2>📂 Project Structure</h2>
 <pre><code class="language-text">Group-Hello-Kitty/
 │
+├── Picture/              # Picture use to edit to video
+├── Video/                # Video use to upload to Youtube
 ├── main.py               # Python script to send prompts to ComfyUI
 ├── prompts.txt           # 4 positive prompts (anime-style descriptions)
 ├── story.txt             # Matching narration (used for video subtitles or guidance)
